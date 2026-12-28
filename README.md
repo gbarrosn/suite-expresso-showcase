@@ -1,42 +1,49 @@
-# Suíte Expresso
+# Suíte Expresso | Gestão operacional multiplataforma
 
-Vitrine pública de um sistema de gestão operacional multiplataforma desenvolvido para o contexto do Expresso Cidadão.
+**Uma experiência integrada para acompanhar a operação, do registro em campo à visão gerencial.**
+
+A Suíte Expresso é um case de desenvolvimento de aplicações Android e desktop para apoiar rotinas distribuídas de atendimento e gestão.
 
 ## Problema
 
-Equipes de diferentes unidades precisam acompanhar chamados, visitas técnicas e rotinas administrativas em fluxos distribuídos.
+Quando solicitações, visitas, frequência e acompanhamento gerencial ficam em ferramentas separadas, a informação perde contexto. Equipes técnicas precisam responder rapidamente, enquanto gestores precisam enxergar o estado das demandas sem duplicar o trabalho.
 
 ## Solução
 
-Aplicações Android e desktop reúnem o acompanhamento operacional, com notificações, relatórios e integração de serviços.
+| Fluxo | O que a aplicação organiza |
+| --- | --- |
+| Chamados | Abertura, priorização, atribuição, filtros, atualização e acompanhamento. |
+| Visitas técnicas | Registro e acompanhamento de atividades vinculadas às demandas. |
+| Frequência e rotinas | Consulta e tratamento de informações de ponto conforme as responsabilidades. |
+| Gestão | Relatórios, indicadores e integração com serviços existentes. |
+| Mobilidade | Aplicações Android e desktop, com fluxos adequados a cada dispositivo. |
 
-## Funcionalidades
-
-- Abertura, atribuição e acompanhamento de chamados.
-- Registro de visitas técnicas e relatórios.
-- Consulta e tratamento de divergências de frequência.
-- Painéis gerenciais e acesso conforme permissões.
-
-## Arquitetura
+## Fluxo de acompanhamento (exemplo fictício)
 
 ```mermaid
 flowchart LR
-  A[Android] --> S[Serviços de integração]
-  D[Desktop] --> S
-  S --> P[Persistência]
-  S --> N[Notificações]
+  A["Solicitante registra demanda"] --> B["Fila por área"]
+  B --> C["Equipe técnica acompanha"]
+  C --> D["Atualização / resolução"]
+  D --> E["Histórico e relatório"]
+  C --> F["Notificações contextuais"]
+  F --> A
 ```
 
-## Tecnologias
+O exemplo ilustra o percurso de um chamado de manutenção. A solicitação ganha responsável, registros de acompanhamento e um histórico consultável, com informações que também apoiam a elaboração de relatórios.
 
-Kotlin, Jetpack Compose, Electron, React, TypeScript, Google Apps Script e Firebase.
+## Decisões técnicas
 
-## Demonstração
+- Android com Kotlin e Jetpack Compose; desktop com Electron, React e TypeScript.
+- Integração com serviços, Google Apps Script e Firebase para sincronização e notificações.
+- Autenticação e autorização centralizadas para preservar as responsabilidades de cada função.
+- Interfaces com temas claro e escuro, filtros e adaptação aos diferentes contextos de trabalho.
+- Relatórios gerenciais que transformam registros operacionais em informação organizada.
 
-Uma demonstração interativa com dados fictícios está em preparação no portfólio. Consulte o [perfil profissional](https://github.com/gbarrosn) para acompanhar a publicação.
+## Escopo
 
-## Escopo desta vitrine
+Case técnico de experiência em desenvolvimento. Os diagramas acima são representações conceituais e o exemplo é fictício. Não são divulgados dados de atendimento, informações de colaboradores, sistemas internos, credenciais, código institucional ou marcas governamentais.
 
-Documentação resumida para apresentação profissional. O código de produção e os dados operacionais permanecem privados. A divulgação de imagens e demonstrações depende de revisão e autorização.
+O código de produção permanece em ambiente privado. Esta vitrine não é um canal oficial do órgão nem uma oferta de licenciamento do sistema institucional.
 
-[Perfil profissional](https://github.com/gbarrosn)
+[Ver perfil de Gabriel Barros](https://github.com/gbarrosn)
